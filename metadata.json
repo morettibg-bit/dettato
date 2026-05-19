@@ -1,0 +1,6 @@
+{
+  "name": "Fluent Dictation",
+  "description": "Un'app per dettare testo tramite microfono e farlo correggere dall'intelligenza artificiale per renderlo più fluido e naturale.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
